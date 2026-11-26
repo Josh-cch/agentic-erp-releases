@@ -5,26 +5,32 @@
 
   THIS IS THE SERVED COPY — the file the app and WinSparkle read, at the root of this repository:
     https://raw.githubusercontent.com/Josh-cch/agentic-erp-releases/HEAD/appcast.xml
-  `HEAD` follows the repository's default branch, so the URL survives a branch rename. The working
-  draft lives in the code repository at `agentic_erp_flutter/appcast.xml`; keep the two identical.
+  `HEAD` follows the repository's default branch, so the URL survives a branch rename.
 
-  Each release is one <item>. Keep the fields truthful:
-    sparkle:version        the comparable number (what `deskAppVersion` in desk_release.dart matches)
-    sparkle:shortVersionString  the number shown to the person
-    <enclosure url>        the GitHub Release download URL for the installer asset
+  THE SPARKLE NAMESPACE MUST BE THIS ONE:
+    http://www.andymatuschak.org/xml-namespaces/sparkle
+  WinSparkle 0.8.1 matches sparkle fields by that URI. A different URI (e.g. andymatuschak.org/ns/sparkle)
+  makes every sparkle:version invisible to it, so the dialog answers 「您已是最新版本！」 even when the feed
+  names a newer release — observed 2026-11-27 with v0.0.2 published while v0.0.1 was running.
+
+  Each release is one <item>. Keep the fields truthful; WinSparkle reads them as ATTRIBUTES:
+    sparkle:version            the comparable number (what `deskAppVersion` in desk_release.dart matches)
+    sparkle:shortVersionString the number shown to the person
+    <enclosure url>            the GitHub Release download URL for the installer asset
+    <enclosure type>           application/x-msdownload, the standard installer type
+  WinSparkle takes the running version from this exe's VERSIONINFO (Flutter stamps it from pubspec.yaml),
+  and lib/settings/desk_update.dart also states it through win_sparkle_set_app_details.
   Publish steps, the installer build, and what to update here are in tool/RELEASE.md.
 -->
-<rss version="2.0" xmlns:sparkle="http://andymatuschak.org/ns/sparkle">
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
     <channel>
         <title>Agentic ERP 更新日誌</title>
         <link>https://github.com/Josh-cch/agentic-erp-releases/releases</link>
         <description>Agentic ERP 的發布記錄 · 安裝檔放在 GitHub Releases</description>
-        <item>
+        <item sparkle:version="0.0.2" sparkle:shortVersionString="0.0.2">
             <!-- 發布時改成實際的版本號與 tag;下載連結必須指向該 Release 上傳的安裝檔資產。 -->
             <title>Agentic ERP 0.0.2 釋出</title>
             <link>https://github.com/Josh-cch/agentic-erp-releases/releases/tag/v0.0.2</link>
-            <sparkle:version>0.0.2</sparkle:version>
-            <sparkle:shortVersionString>0.0.2</sparkle:shortVersionString>
 
             <description><![CDATA[
                 <ul>
@@ -39,8 +45,9 @@
             <enclosure
                 url="https://github.com/Josh-cch/agentic-erp-releases/releases/download/v0.0.2/agentic_erp.exe"
                 sparkle:version="0.0.2"
+                sparkle:shortVersionString="0.0.2"
                 sparkle:os="windows"
-                type="application/x-windows-installer" />
+                type="application/x-msdownload" />
 
             <!-- macOS 尚未發布。Sparkle 需要簽名的 .zip(含 .app),並要在 appcast 加 sparkle:dsaSignature
                  或 sparkle:ed25519Signature;等 macOS 版存在時再補這列,不要先放一個空的連結。 -->
