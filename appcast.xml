@@ -3,9 +3,10 @@
   The update feed for Agentic ERP. Read by WinSparkle (Windows) through package:auto_updater, and
   read by the app's own 關於 page (lib/settings/desk_release.dart) for the newest version and notes.
 
-  Served from this repository at:
-    https://raw.githubusercontent.com/Josh-cch/agentic_erp/HEAD/agentic_erp_flutter/appcast.xml
-  `HEAD` follows the repository's default branch, so the URL survives a branch rename.
+  THIS IS THE SERVED COPY — the file the app and WinSparkle read, at the root of this repository:
+    https://raw.githubusercontent.com/Josh-cch/agentic-erp-releases/HEAD/appcast.xml
+  `HEAD` follows the repository's default branch, so the URL survives a branch rename. The working
+  draft lives in the code repository at `agentic_erp_flutter/appcast.xml`; keep the two identical.
 
   Each release is one <item>. Keep the fields truthful:
     sparkle:version        the comparable number (what `deskAppVersion` in desk_release.dart matches)
