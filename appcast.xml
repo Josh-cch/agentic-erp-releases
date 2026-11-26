@@ -21,23 +21,24 @@
         <description>Agentic ERP 的發布記錄 · 安裝檔放在 GitHub Releases</description>
         <item>
             <!-- 發布時改成實際的版本號與 tag;下載連結必須指向該 Release 上傳的安裝檔資產。 -->
-            <title>Agentic ERP 1.0.0 釋出</title>
-            <link>https://github.com/Josh-cch/agentic-erp-releases/releases/tag/v1.0.0</link>
-            <sparkle:version>1.0.0</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <title>Agentic ERP 0.0.2 釋出</title>
+            <link>https://github.com/Josh-cch/agentic-erp-releases/releases/tag/v0.0.2</link>
+            <sparkle:version>0.0.2</sparkle:version>
+            <sparkle:shortVersionString>0.0.2</sparkle:shortVersionString>
 
             <description><![CDATA[
                 <ul>
                     <li>主頁:總帳控制台(營收、待核准佇列、分店彙總、今日警示)</li>
                     <li>三個 app:產品主檔、銷售單據、客戶關係</li>
                     <li>設定:主題、語言,及新增的關於頁(版本與更新)</li>
+                    <li>新增AI接口, 分店管理 (Hidden)</li>
                 </ul>
             ]]></description>
 
             <!-- Windows:WinSparkle 會下載這個 url 並執行它,所以必須是安裝程式(.exe),不是 zip。 -->
             <enclosure
-                url="https://github.com/Josh-cch/agentic-erp-releases/releases/download/v1.0.0/agentic_erp.exe"
-                sparkle:version="1.0.0"
+                url="https://github.com/Josh-cch/agentic-erp-releases/releases/download/v0.0.2/agentic_erp.exe"
+                sparkle:version="0.0.2"
                 sparkle:os="windows"
                 type="application/x-windows-installer" />
 
