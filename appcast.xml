@@ -27,6 +27,35 @@
         <title>Agentic ERP 更新日誌</title>
         <link>https://github.com/Josh-cch/agentic-erp-releases/releases</link>
         <description>Agentic ERP 的發布記錄 · 安裝檔放在 GitHub Releases</description>
+        <item sparkle:version="0.0.3" sparkle:shortVersionString="0.0.3">
+            <!-- 0.0.3:安裝檔尚未上傳前,這個下載連結會 404;上傳 v0.0.3 的 agentic_erp.exe 後才會生效。 -->
+            <title>Agentic ERP 0.0.3 釋出</title>
+            <link>https://github.com/Josh-cch/agentic-erp-releases/releases/tag/v0.0.3</link>
+            <pubDate>Sun, 04 Dec 2026 01:20:00 +0800</pubDate>
+
+            <description><![CDATA[
+                <ul>
+                    <li>主頁:公司名與 logo、底部狀態列(營業日與時鐘)、設定與回到主頁按鈕</li>
+                    <li>產品目錄分頁:預設顯示 48 項,捲動到底才載入更多;上萬項目錄不再凍結</li>
+                    <li>產品與單據搜尋改為不分大小寫</li>
+                    <li>銷售單據:結單完成、每個產品項可退貨(直至件數用盡),新增留言與記錄面板</li>
+                    <li>客戶關係:客戶資料與機會管線兩版面,文案改為台灣繁體</li>
+                    <li>設定:新增 API 分支 · Supplier API 連線匯入產品,AI API 選擇服務供應商</li>
+                    <li>登入界面優化,帳號由系統管理員開通(不開放自助註冊)</li>
+                </ul>
+            ]]></description>
+
+            <!-- Windows:WinSparkle 會下載這個 url 並執行它,所以必須是安裝程式(.exe),不是 zip。 -->
+            <enclosure
+                url="https://github.com/Josh-cch/agentic-erp-releases/releases/download/v0.0.3/agentic_erp.exe"
+                sparkle:version="0.0.3"
+                sparkle:shortVersionString="0.0.3"
+                sparkle:os="windows"
+                type="application/x-msdownload" />
+
+            <!-- macOS 尚未發布。Sparkle 需要簽名的 .zip(含 .app),並要在 appcast 加 sparkle:dsaSignature
+                 或 sparkle:ed25519Signature;等 macOS 版存在時再補這列,不要先放一個空的連結。 -->
+        </item>
         <item sparkle:version="0.0.2" sparkle:shortVersionString="0.0.2">
             <!-- 發布時改成實際的版本號與 tag;下載連結必須指向該 Release 上傳的安裝檔資產。 -->
             <title>Agentic ERP 0.0.2 釋出</title>
@@ -34,9 +63,9 @@
 
             <description><![CDATA[
                 <ul>
-                    <li>主頁:總帳控制台(營收、待核准佇列、分店彙總、今日警示)</li>
                     <li>三個 app:產品主檔、銷售單據、客戶關係</li>
                     <li>設定:主題、語言,及新增的關於頁(版本與更新)</li>
+                    <li>更新登入接口</li>
                     <li>新增AI接口, 分店管理 (Hidden)</li>
                 </ul>
             ]]></description>
