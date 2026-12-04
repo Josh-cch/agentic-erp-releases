@@ -35,13 +35,13 @@
 
             <description><![CDATA[
                 <ul>
-                    <li>主頁:公司名與 logo、底部狀態列(營業日與時鐘)、設定與回到主頁按鈕</li>
-                    <li>產品目錄分頁:預設顯示 48 項,捲動到底才載入更多;上萬項目錄不再凍結</li>
-                    <li>產品與單據搜尋改為不分大小寫</li>
-                    <li>銷售單據:結單完成、每個產品項可退貨(直至件數用盡),新增留言與記錄面板</li>
-                    <li>客戶關係:客戶資料與機會管線兩版面,文案改為台灣繁體</li>
-                    <li>設定:新增 API 分支 · Supplier API 連線匯入產品,AI API 選擇服務供應商</li>
-                    <li>登入界面優化,帳號由系統管理員開通(不開放自助註冊)</li>
+                    <li>Home Page: Company name and logo, bottom status bar (business days and clock), and buttons for Settings and returning to the Home Page.</li>
+                    <li>Product Catalog: Displays 48 items by default, with additional items loading only upon scrolling to the bottom; eliminates freezing when browsing catalogs containing tens of thousands of items.</li>
+                    <li>Product and Document Search: Now case-insensitive.</li>
+                    <li>Sales Documents: Supports transaction finalization and item-level returns (up to the total quantity sold); includes a new panel for adding comments and logs.</li>
+                    <li>Customer Relations: Features separate views for Customer Data and Opportunity Pipelines; text localized for Taiwan (Traditional Chinese).</li>
+                    <li>Settings: Added an API section—includes a Supplier API for importing products and an AI API for selecting service providers.</li>
+                    <li>Optimized Login Interface: Accounts must be provisioned by a system administrator (self-registration is not supported).</li>
                 </ul>
             ]]></description>
 
