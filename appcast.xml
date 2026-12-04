@@ -63,10 +63,10 @@
 
             <description><![CDATA[
                 <ul>
-                    <li>三個 app:產品主檔、銷售單據、客戶關係</li>
-                    <li>設定:主題、語言,及新增的關於頁(版本與更新)</li>
-                    <li>更新登入接口</li>
-                    <li>新增AI接口, 分店管理 (Hidden)</li>
+                    <li>Three apps: Product Master, Sales Documents, and Customer Relations</li>
+                    <li>Settings: Themes, language, and a new "About" page (version and updates)</li>
+                    <li>Updated login interface</li>
+                    <li>Added AI interface and branch management (Hidden)</li>
                 </ul>
             ]]></description>
 
